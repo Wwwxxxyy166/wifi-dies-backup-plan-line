@@ -1,5 +1,9 @@
 import os
 
+# Coordinator pass 2026-12-20: cavemen round a fire is the image
+# that carries it, the ceremonial unplug is what everyone really
+# does first, and Googled questions are the family punchline.
+# The line is 175 of 240 characters, one sentence, no links or names.
 # Drafting notes (kept so the revision trail is visible):
 # Draft 1: 'If the Wi-Fi dies we will talk to each other like old times.' (familiar, no image)
 # Draft 2: 'We will sit around the router and unplug it and hope.' (ritual appears, ending weak)
